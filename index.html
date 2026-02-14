@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMPL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Name Input -->
+    <div id="name-wrapper" class="name-wrapper">
+       <h1 style="color:green; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: 800;">SMPL</h1> 
+        <h2>Enter Your Name and Play Cricket🏏</h2>
+        <input type="text" placeholder="Enter Your Name" name="name" id="name">
+        <button id="next">Next</button>
+    </div>
+
+    <!-- Team Selection -->
+    <div id="teams-wrapper" class="hide">
+        <div>
+            <div class="team" id="pk" data-team="pak">Pakistan</div>
+            <div class="team" id="zm" data-team="zim">Zimbabwe</div>
+            <div class="team" id="bg" data-team="ban">Bangladesh</div>
+            <div class="team" id="sl" data-team="sl">Sri Lanka</div>
+            <div class="team" id="au" data-team="aus">Australia</div>
+            <div class="team" id="smc" data-team="smc">SMIT Cheeteh</div>
+        </div>
+        <button id="next">Next</button>
+    </div>
+
+    <!-- Toss -->
+    <div id="toss-wrapper" class="hide">
+        <div id="toss-coins">
+            <div class="toss" id="hd">Heads</div>
+            <div class="toss" id="tl">Tails</div>
+        </div>
+        <button id="next">Next</button>
+    </div>
+
+    <!-- Batting/Bowling -->
+    <div id="elected-wrapper" class="hide">
+        <div id="elected-sides">
+            <div class="side" id="bat"> <img src="zimbu.png" alt=""> Batting</div>
+            <div class="side" id="bowl"><img src="amir.webp" alt="">Bowling</div>
+        </div>
+        <button id="next">Next</button>
+    </div>
+
+    <!-- Play Screen -->
+    <div id="play-wrapper" class="hide" tabindex="0">
+        <h1><span>You're</span> <span id="play-type">-</span> <span>ing</span></h1>
+        <div class="scoreboard">
+            <span>Score: </span><span id="score">0</span>
+            <span>Wickets: </span><span id="wickets">0</span>
+            <span>Target: </span><span id="target">N/A</span>
+        </div>
+        <div id="user-side"></div>
+
+        <button id="play">Play</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
+
+
